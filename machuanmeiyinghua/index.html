@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻传媒映画_麻传媒出品风格_麻传媒影像创作_麻传媒</title>
+<meta name="description" content="麻传媒映画是麻传媒旗下影像创作厂牌，专注人物纪实、城市短片与品牌影像，呈现麻传媒的拍摄方式、作品与团队动态。">
+<meta name="keywords" content="麻传媒映画,麻传媒,麻传媒出品,麻传媒影像,麻传媒短片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#15171f;
+  --ink-soft:#3b4052;
+  --muted:#6c7285;
+  --line:#e3e6ef;
+  --bg:#f6f7fb;
+  --paper:#ffffff;
+  --brand:#2b3a8f;
+  --brand-2:#4f63c9;
+  --accent:#e8833a;
+  --accent-soft:#fdf0e4;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,30,60,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4.2vw,2.8rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;color:var(--ink);letter-spacing:.04em}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+.logo:hover{color:var(--ink)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--ink-soft);cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover{background:#eef1fb;color:var(--brand)}
+.header-cta{display:flex;gap:.5rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;
+  padding:.62rem 1.15rem;font-size:.94rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(43,58,143,.24)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;box-shadow:0 10px 22px rgba(43,58,143,.3)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#cdd4ee}
+.btn-ghost:hover{background:#eef1fb;color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(232,131,58,.42),transparent 62%),
+    linear-gradient(135deg,#1d2559 0%,#2b3a8f 55%,#3f4fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:56px 56px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffd9b8;border:1px solid rgba(255,217,184,.45);border-radius:999px;padding:.28rem .9rem;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffc38c}
+.hero p.lead{color:#dfe3f6;font-size:clamp(1rem,1.5vw,1.09rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.5rem 0 1.6rem}
+.hero-actions .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(232,131,58,.35)}
+.hero-actions .btn-primary:hover{background:#f0924a;color:#221605}
+.hero-actions .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.1rem}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff}
+.hero-stats span{font-size:.84rem;color:#c3caea}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(8,12,40,.42);border:1px solid rgba(255,255,255,.2)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.4rem}
+.section-head p{color:var(--muted);margin:0}
+.bg-paper{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(24,30,60,.14);border-color:#c9d1f0}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.5rem}
+.card-body p{color:var(--muted);font-size:.94rem;margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:600;color:var(--brand);
+  background:#eef1fb;border-radius:999px;padding:.18rem .68rem;margin-bottom:.7rem;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.86rem;color:var(--muted)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .16s ease,color .16s ease,border-color .16s ease;
+  font-family:inherit;
+}
+.icon-btn:hover{background:#eef1fb;color:var(--brand);border-color:#c9d1f0}
+.icon-btn.active{background:var(--accent-soft);border-color:#f5c69a;color:#a45213}
+.icon-btn.active-like{background:#eef1fb;border-color:#b9c4ee;color:var(--brand)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.16s;
+}
+.filter-bar .chip:hover{border-color:#c9d1f0;color:var(--brand)}
+.filter-bar .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{position:relative;margin-left:auto;min-width:200px}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:11px;padding:.55rem .9rem;
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(79,99,201,.16)}
+.hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fbfcff}
+.empty.show{display:block}
+
+/* works */
+.work{display:grid;grid-template-columns:1.02fr .98fr;gap:0;align-items:stretch;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);margin-bottom:1.4rem}
+.work:nth-child(even) .work-media{order:2}
+.work-media img{height:100%;width:100%;object-fit:cover;min-height:230px}
+.work-body{padding:clamp(1.2rem,2.6vw,2rem)}
+.work-body h3{font-size:clamp(1.12rem,2vw,1.42rem)}
+.work-body p{color:var(--ink-soft);font-size:.96rem}
+.meta-row{display:flex;flex-wrap:wrap;gap:.5rem .9rem;font-size:.83rem;color:var(--muted);margin-bottom:.8rem}
+.meta-row span::before{content:"·";margin-right:.5rem;color:#c3c8da}
+.meta-row span:first-child::before{content:""}
+
+/* story text block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover}
+.prose p{color:var(--ink-soft);font-size:.98rem}
+.prose strong{color:var(--ink)}
+
+/* team */
+.member{text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.1rem;box-shadow:var(--shadow);transition:transform .2s ease}
+.member:hover{transform:translateY(-4px)}
+.member img{width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid #eef1fb}
+.member h3{font-size:1.05rem;margin-bottom:.15rem}
+.member .role{font-size:.84rem;color:var(--accent);font-weight:600;margin-bottom:.5rem}
+.member p{font-size:.88rem;color:var(--muted);margin:0 0 .9rem}
+.link-more{
+  border:none;background:none;color:var(--brand);font-size:.88rem;font-weight:600;cursor:pointer;
+  font-family:inherit;padding:.2rem .1rem;border-bottom:1px solid transparent;
+}
+.link-more:hover{border-bottom-color:var(--brand)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--paper);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f7f8fd}
+.faq-q .chev{flex:0 0 auto;transition:transform .2s ease;color:var(--brand-2);font-weight:700}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,#1d2559,#2b3a8f 60%,#4a5cc0);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 44px rgba(29,37,89,.3);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#d5daf3;margin:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:11px;padding:.66rem .95rem;font-size:.94rem;font-family:inherit;
+}
+.form-row input::placeholder{color:#c8cee9}
+.form-row input:focus{outline:none;border-color:#ffc38c;background:rgba(255,255,255,.18)}
+.form-note{font-size:.82rem;color:#b9c1e5;margin:.6rem 0 0}
+
+/* footer */
+.site-footer{background:#101530;color:#aab2d4;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#aab2d4;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#8f98bd}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;font-size:.84rem;color:#7e88b0}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;border:none;cursor:pointer;
+  width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(43,58,143,.38);opacity:0;visibility:hidden;transition:.25s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-2)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#15171f;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;visibility:hidden;transition:.25s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,16,38,.58);z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:#f1f3fa;border-radius:50%;
+  width:32px;height:32px;cursor:pointer;font-size:1rem;color:var(--ink-soft);
+}
+.modal .close:hover{background:#e3e7f5}
+.modal .member-info{display:flex;gap:.9rem;align-items:center;margin-bottom:.9rem}
+.modal .member-info img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .work{grid-template-columns:1fr}
+  .work:nth-child(even) .work-media{order:0}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(24,30,60,.12);
+    padding:.6rem .8rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem;font-size:1rem}
+  .header-cta .btn-ghost{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .main-nav a{min-height:44px;display:flex;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="麻传媒映画首页">
+      <span class="dot" aria-hidden="true">麻</span>
+      <span>麻传媒映画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">影画作品</a></li>
+        <li><a href="#method">创作方法</a></li>
+        <li><a href="#team">主创团队</a></li>
+        <li><a href="#journal">影像手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="#works">看作品</a>
+      <a class="btn btn-primary" href="#contact">预约沟通</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">麻传媒 · 影像厂牌</span>
+        <h1 id="heroTitle">麻传媒映画：把真实的人与城，拍成可被记住的影像</h1>
+        <p class="lead">麻传媒映画以人物纪事与城市短片为核心方向，用克制的镜头语言记录日常里的力量。我们相信，麻传媒出品的每一部短片，起点都是一次耐心的倾听，而不是一次仓促的开机。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览 2026 年度作品</a>
+          <a class="btn btn-ghost" href="#method">了解创作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>86</strong><span>已完成影像项目</span></div>
+          <div><strong>24</strong><span>长期合作创作者</span></div>
+          <div><strong>9</strong><span>年度城市拍摄地</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="麻传媒映画拍摄现场，导演与摄影团队在取景器中确认画面构图" width="1200" height="900" loading="eager" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-paper" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于麻传媒映画</span>
+        <h2 id="aboutTitle">一支以人物为核心的影像创作团队</h2>
+        <p>麻传媒映画并不追逐夸张的视觉奇观，而是把注意力放回人本身。我们做过修表匠的双手、夜班公交司机的一天，也做过老街改造前的最后一个夏天。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p><strong>麻传媒映画</strong>成立于影像叙事逐渐被短视频节奏压缩的年代。我们反而慢下来：先写人物小传，再做现场探访，最后才进入拍摄。每一部短片的平均筹备周期在四周以上，其中一半时间用于与拍摄对象建立信任。</p>
+          <p>在麻传媒的日常里，脚本不是台词本，而是问题清单。摄影组会提前知道哪些瞬间可能发生，但不预设它们必须发生。这种工作方式让画面保留了呼吸感，也让采访对象愿意在镜头前多停留一会儿。</p>
+          <p>我们服务过城市更新项目、地方品牌的年度影像、独立书店与社区食堂的纪录短片。麻传媒出品的作品通常控制在 6 到 18 分钟，适合影展展映、机构放映与线上传播三种场景，同一素材会按不同版本重新剪辑。</p>
+          <p>如果要用一句话概括麻传媒映画的定位：我们是记录者，也是编辑者。我们不制造故事，只把被忽略的部分重新放回观众眼前。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1100&q=70" alt="麻传媒映画摄影团队在街头拍摄人物纪实素材，使用手持摄影机与自然光" width="1100" height="760" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS + FILTER -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">影画作品</span>
+        <h2 id="worksTitle">2026 年度片单：人物、城市与手艺</h2>
+        <p>以下为麻传媒映画本年度已完成或在制的影像项目，可按类型筛选，也可直接搜索片名与关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="人物" aria-pressed="false">人物纪实</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市短片</button>
+        <button class="chip" data-filter="手艺" aria-pressed="false">手艺纪录</button>
+        <button class="chip" data-filter="品牌" aria-pressed="false">品牌影像</button>
+        <div class="search-box">
+          <label class="visually-hidden" for="workSearch" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索片名 / 关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">当前显示 6 部作品。</p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work-item" data-cat="人物" data-title="夜班司机的一天 人物纪实 通勤 城市">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="麻传媒映画人物纪实短片《夜班司机的一天》剧照，清晨街道与公交车" width="900" height="563" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">人物纪实</span>
+            <h3>夜班司机的一天</h3>
+            <p>跟拍一位夜班公交司机 14 小时，记录城市入睡与醒来之间的空隙。麻传媒映画用固定机位与自然声完成全片。</p>
+            <div class="card-foot">
+              <span>片长 12 分钟</span>
+              <div>
+                <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="ic">♡</span> <span class="like-num">128</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-cat="手艺" data-title="修表匠的四十年 手艺纪录 老城区 匠人">
+          <img src="https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?auto=format&fit=crop&w=900&q=70" alt="麻传媒映画手艺纪录短片《修表匠的四十年》剧照，工作台上放大镜与钟表零件" width="900" height="563" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">手艺纪录</span>
+            <h3>修表匠的四十年</h3>
+            <p>一间两平方米的修表铺，四十年间换过三代门头。麻传媒团队用微距镜头呈现指尖与齿轮的关系。</p>
+            <div class="card-foot">
+              <span>片长 9 分钟</span>
+              <div>
+                <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="ic">♡</span> <span class="like-num">204</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-cat="城市" data-title="最后一个夏天 城市短片 老街改造 邻里">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="麻传媒映画城市短片《最后一个夏天》剧照，傍晚城市老街巷口与行人" width="900" height="563" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">城市短片</span>
+            <h3>最后一个夏天</h3>
+            <p>老街改造前的六十天，六户邻居的饭桌与走廊。麻传媒映画以静观视角保留生活原声，不做旁白解释。</p>
+            <div class="card-foot">
+              <span>片长 18 分钟</span>
+              <div>
+                <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="ic">♡</span> <span class="like-num">317</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-cat="品牌" data-title="一间书店的四季 品牌影像 书店 社区">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="麻传媒映画品牌影像《一间书店的四季》剧照，书店内木质书架与阅读灯光" width="900" height="563" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">品牌影像</span>
+            <h3>一间书店的四季</h3>
+            <p>为社区书店拍摄的年度影像，按春夏秋冬四次回访同一批读者。麻传媒出品，同时剪辑 90 秒传播版。</p>
+            <div class="card-foot">
+              <span>片长 11 分钟</span>
+              <div>
+                <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="ic">♡</span> <span class="like-num">96</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-cat="人物" data-title="说话很轻的人 人物纪实 访谈 社区">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="麻传媒映画人物纪实短片《说话很轻的人》剧照，受访者在自然光下接受访谈" width="900" height="563" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">人物纪实</span>
+            <h3>说话很轻的人</h3>
+            <p>一位社区图书管理员的口述影像，麻传媒映画用长时间固定镜头让受访者自己决定停顿的长度。</p>
+            <div class="card-foot">
+              <span>片长 7 分钟</span>
+              <div>
+                <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="ic">♡</span> <span class="like-num">152</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-cat="城市" data-title="清晨五点零七分 城市短片 晨间 通勤">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="麻传媒映画城市短片《清晨五点零七分》剧照，清晨薄雾中的城市天际线与街灯" width="900" height="563" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">城市短片</span>
+            <h3>清晨五点零七分</h3>
+            <p>以同一时刻切入城市的不同角落：早餐铺、码头、急诊走廊。麻传媒以时间点为结构完成这部城市短片。</p>
+            <div class="card-foot">
+              <span>片长 14 分钟</span>
+              <div>
+                <button class="icon-btn like-btn" type="button" aria-pressed="false"><span class="ic">♡</span> <span class="like-num">241</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的作品，换个关键词试试，比如「人物」「城市」或「书店」。</div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method" class="bg-paper" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">创作方法</span>
+        <h2 id="methodTitle">麻传媒映画的四步创作流程</h2>
+        <p>流程本身不神秘，难的是每一步都愿意多留一点时间。下面是我们近三年反复验证的工作框架。</p>
+      </div>
+      <div class="grid grid-3" style="margin-bottom:1.4rem">
+        <article class="card"><div class="card-body">
+          <span class="tag">01 · 前期探访</span>
+          <h3>先认识人，再谈镜头</h3>
+          <p>团队至少进行一次不带设备的探访，确认拍摄对象愿意被记录的边界。麻传媒映画会把边界写进拍摄说明，现场由导演统一把关。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="tag">02 · 结构设计</span>
+          <h3>用问题组织段落</h3>
+          <p>脚本以问题清单替代台词，每个段落对应一个待回答的问题。麻传媒的剪辑组在开机前就参与结构讨论，避免后期材料失衡。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="tag">03 · 现场拍摄</span>
+          <h3>自然光优先</h3>
+          <p>能用现场光就不加灯，能保留环境声就不铺音乐。麻传媒映画多数作品采用双机位，主机稳定、副机游走，兼顾呼吸感与信息量。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="tag">04 · 版本交付</span>
+          <h3>一片三版</h3>
+          <p>同一项目通常交付影展版、机构放映版与线上传播版三种时长。麻传媒会为每个版本单独混音，保证手机外放也能听清台词。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="tag">贯穿全程</span>
+          <h3>授权与回看</h3>
+          <p>成片前邀请拍摄对象共同回看，确认没有越界内容。麻传媒映画认为，尊重比效果更值得坚持，这也是我们能持续回访的原因。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="tag">质量底线</span>
+          <h3>三条自查清单</h3>
+          <p>画面是否讲清了人、声音是否交代了处境、结尾是否留下了余味。三条不同时满足，麻传媒映画宁可延长一周制作周期。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">主创团队</span>
+        <h2 id="teamTitle">把片子做完的人</h2>
+        <p>麻传媒映画采用小规模固定班底加外部协作的方式，每个项目配备导演、摄影、剪辑与制片四个核心角色。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70" alt="麻传媒映画导演林序的个人头像，短发女性在自然光下的侧脸" width="300" height="300" loading="lazy" decoding="async">
+          <h3>林序</h3>
+          <p class="role">导演 / 内容统筹</p>
+          <p>擅长人物纪实结构设计，主导麻传媒映画多个城市短片项目。</p>
+          <button class="link-more" data-member="linxu" type="button">查看创作者信息</button>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="麻传媒映画摄影指导周叙白的个人头像，手持摄影机的男性侧影" width="300" height="300" loading="lazy" decoding="async">
+          <h3>周叙白</h3>
+          <p class="role">摄影指导</p>
+          <p>坚持自然光与手持摄影，负责麻传媒映画的影像质感与镜头语言。</p>
+          <button class="link-more" data-member="zhouxubai" type="button">查看创作者信息</button>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70" alt="麻传媒映画剪辑师陈岚的个人头像，正面自然光人物肖像" width="300" height="300" loading="lazy" decoding="async">
+          <h3>陈岚</h3>
+          <p class="role">剪辑 / 声音设计</p>
+          <p>负责麻传媒映画的后期结构与混音，主张让环境声参与叙事。</p>
+          <button class="link-more" data-member="chenlan" type="button">查看创作者信息</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" class="bg-paper" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">影像手记</span>
+        <h2 id="journalTitle">拍摄之外的记录</h2>
+        <p>麻传媒映画的现场笔记与创作复盘，写给对影像叙事感兴趣的同行与观众。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="麻传媒映画影像手记配图，电影院内放映厅的座椅与银幕光线" width="1000" height="625" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">放映复盘</span>
+            <h3>一场只有三十人的放映，为什么值得做</h3>
+            <p>麻传媒映画今年在小剧场做过三次内部放映。观众少，反馈却比线上更具体。我们整理了现场问答里最常出现的五个问题，涉及镜头伦理与剪辑取舍。</p>
+            <div class="card-foot">
+              <span>2026 年 11 月</span>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70" alt="麻传媒映画影像手记配图，摄影机取景器与拍摄场记板" width="1000" height="625" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">方法笔记</span>
+            <h3>当受访者突然沉默，镜头应该停多久</h3>
+            <p>沉默不是素材事故，而是信息本身。麻传媒映画在剪辑时会给每次停顿单独做标记，本文分享我们判断停顿长度是否保留的三个依据。</p>
+            <div class="card-foot">
+              <span>2026 年 10 月</span>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="麻传媒映画影像手记配图，团队围坐讨论拍摄脚本与分镜表" width="1000" height="625" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">项目拆解</span>
+            <h3>《最后一个夏天》的六十分钟素材取舍</h3>
+            <p>从 14 小时素材剪到 18 分钟，最先被删掉的往往是最"好看"的镜头。麻传媒剪辑组记录了一次真实的删减过程，包括三场最终没有进入成片的饭桌戏。</p>
+            <div class="card-foot">
+              <span>2026 年 9 月</span>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=70" alt="麻传媒映画影像手记配图，摄影师在黄昏街道调整摄影设备" width="1000" height="625" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">器材与光</span>
+            <h3>没有补光的黄昏，怎么保住人物肤色</h3>
+            <p>麻传媒映画的多数外景都在自然光下完成。这篇手记整理了三个我们常用的机身参数组合，以及一次因为云层变化而临时改拍顺序的经历。</p>
+            <div class="card-foot">
+              <span>2026 年 8 月</span>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS DETAIL -->
+  <section aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">深度作品</span>
+        <h2 id="featureTitle">近期重点项目的完整记录</h2>
+        <p>两个正在进行长期回访的项目，麻传媒映画会持续更新拍摄日志与放映安排。</p>
+      </div>
+
+      <article class="work">
+        <div class="work-media">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=70" alt="麻传媒映画重点项目《城市呼吸》拍摄现场，人群在广场上的活动剪影" width="1000" height="750" loading="lazy" decoding="async">
+        </div>
+        <div class="work-body">
+          <div class="meta-row">
+            <span>城市短片</span><span>2026 年 6 月启动</span><span>预计片长 22 分钟</span>
+          </div>
+          <h3>《城市呼吸》：记录一条街的十二个时辰</h3>
+          <p>项目选取一条仍在正常运转的街区，在同一日内完成十二个时段的分组拍摄。麻传媒映画希望回答一个非常具体的问题：一条街在无人注意的时段里，究竟是什么样子。</p>
+          <p>拍摄采用定点与游走结合的方式，六个小组分别负责清晨、午间、傍晚与深夜。目前已完成四个时段的素材整理，麻传媒的剪辑组正在做时间轴对齐，预计次年春季完成初剪。</p>
+          <div class="card-foot">
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏项目</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://example.com/macm-yinghua/city-breath">复制项目链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work">
+        <div class="work-media">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1000&q=70" alt="麻传媒映画重点项目《手艺人》拍摄现场，工匠在工作台前专注操作的双手" width="1000" height="750" loading="lazy" decoding="async">
+        </div>
+        <div class="work-body">
+          <div class="meta-row">
+            <span>手艺纪录</span><span>长期回访</span><span>单片 8—15 分钟</span>
+          </div>
+          <h3>《手艺人》系列：让工序被完整看见</h3>
+          <p>系列计划拍摄十位不同工种的手艺人，每位只保留完整的一道工序，不加速、不跳切。麻传媒映画认为，工序的完整性本身就是一种叙事节奏。</p>
+          <p>已完成铁器、木作、织物三位拍摄对象。每集同步产出图文版本，供学校与社区做教学放映使用。麻传媒会为每位手艺人保留一份原始素材备份，以便日后重访时对照。</p>
+          <div class="card-foot">
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏项目</button>
+            <button class="icon-btn copy-btn" type="button" data-copy="https://example.com/macm-yinghua/craft-series">复制项目链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-paper" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于合作与观看</h2>
+        <p>如果你正在考虑影像项目，或想放映麻传媒映画的作品，可以先看看下面这些回答。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">麻传媒映画接受哪些类型的合作？<span class="chev" aria-hidden="true">＋</span></button>
+        <div class="faq-a">主要接受人物纪实、城市文化、手艺纪录与机构品牌影像四类。纯商品广告型项目我们通常不接，除非其中包含真实的人物故事线索。初步沟通时建议说明拍摄对象、期望时长与使用场景。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">从沟通到成片一般需要多久？<span class="chev" aria-hidden="true">＋</span></button>
+        <div class="faq-a">8 至 15 分钟的人物短片通常需要 6 到 10 周，包含前期探访两周、拍摄两到三天、后期四到六周。城市类项目因协调环节较多，周期会更长。麻传媒映画会在立项时给出明确的时间节点表。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以申请放映麻传媒映画的作品吗？<span class="chev" aria-hidden="true">＋</span></button>
+        <div class="faq-a">可以。学校、社区机构与非营利组织的非商业放映，我们通常免费授权，只需提前两周提交放映信息。麻传媒会提供放映版本文件与一份简短的导演说明，便于现场介绍。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄对象的隐私如何保护？<span class="chev" aria-hidden="true">＋</span></button>
+        <div class="faq-a">我们在拍摄前会与拍摄对象签署书面说明，明确可拍摄范围与不可公开的内容。成片前邀请对方共同回看，如有异议会重新剪辑或撤下片段。这是麻传媒映画所有项目的硬性流程。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何成为麻传媒映画的协作创作者？<span class="chev" aria-hidden="true">＋</span></button>
+        <div class="faq-a">我们长期寻找摄影、录音与后期方向的协作伙伴。请准备一段两分钟以内的作品片段与一页自我介绍，说明你习惯的工作方式。麻传媒会在两周内回复是否安排一次线上交流。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">有一个值得被记录的人或地方？</h2>
+          <p>把大致想法留给我们，麻传媒映画会在三个工作日内回复，并附上一份初步的拍摄建议。</p>
+        </div>
+        <div>
+          <form class="form-row" id="contactForm">
+            <label for="contactMail" style="position:absolute;left:-9999px">联系邮箱</label>
+            <input id="contactMail" type="email" placeholder="你的邮箱" required>
+            <button class="btn btn-primary" type="submit">提交沟通</button>
+          </form>
+          <p class="form-note" id="formNote">提交即表示同意我们就该项目与你联系，信息不会用于其他用途。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>麻传媒映画</h3>
+        <p>麻传媒旗下影像创作厂牌，专注人物纪实、城市短片与手艺纪录。用克制的镜头，记录值得被留下的人与事。</p>
+        <p style="margin-top:.8rem">合作邮箱：studio@example.com</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于麻传媒映画</a></li>
+          <li><a href="#works">影画作品</a></li>
+          <li><a href="#method">创作方法</a></li>
+          <li><a href="#team">主创团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#journal">影像手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">项目沟通</a></li>
+          <li><a href="#works">年度片单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注动态</h3>
+        <ul>
+          <li><a href="#journal">放映与活动</a></li>
+          <li><a href="#works">新片上线</a></li>
+          <li><a href="#team">创作者招募</a></li>
+          <li><a href="#contact">媒体联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻传媒映画 · 保留所有权利</span>
+      <span>影像记录 · 人物叙事 · 城市观察</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "麻传媒映画",
+  "alternateName": "麻传媒",
+  "url": "https://example.com/macm-yinghua/",
+  "description": "麻传媒映画是麻传媒旗下影像创作厂牌，专注人物纪实、城市短片与手艺纪录。",
+  "foundingDate": "2019",
+  "email": "studio@example.com",
+  "knowsAbout": ["人物纪实", "城市短片", "手艺纪录", "品牌影像", "麻传媒"],
+  "sameAs": ["https://example.com/macm-yinghua/about"],
+  "worksFor": {"@type": "Organization", "name": "麻传媒"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var icEl = btn.querySelector('.ic');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      if(active){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active-like');
+        icEl.textContent = '♡';
+      } else {
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active-like');
+        icEl.textContent = '♥';
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      if(active){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          fallbackCopy(text);
+        });
+      } else {
+        fallbackCopy(text);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var items = document.querySelectorAll('#workGrid .work-item');
+  var searchInput = document.getElementById('workSearch');
+  var hint = document.getElementById('filterHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat') || '';
+      var title = item.getAttribute('data-title') || '';
+      var text = (item.textContent || '').toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat.indexOf(currentCat) === 0) || (title.indexOf(currentCat) !== -1);
+      var matchText = !q || (title.toLowerCase().indexOf(q) !== -1) || text.indexOf(q) !== -1;
+      var ok = matchCat && matchText;
+      item.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    hint.textContent = '当前显示 ' + visible + ' 部作品。';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var memberData = {
+    linxu: {
+      name: '林序', role: '导演 / 内容统筹',
+      img: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70',
+      desc: '林序负责麻传媒映画的项目结构与叙事方向，擅长在长时间访谈中提炼人物线索。她主导过《最后一个夏天》《城市呼吸》等重点项目，主张导演在现场的首要任务是让拍摄对象忘记机器的存在。'
+    },
+    zhouxubai: {
+      name: '周叙白', role: '摄影指导',
+      img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70',
+      desc: '周叙白坚持自然光与手持摄影，为麻传媒映画建立了稳定的影像质感。他认为摄影机的位置应当来自观察而非设计，常常在拍摄当天临时调整机位，以跟随现场真实发生的变化。'
+    },
+    chenlan: {
+      name: '陈岚', role: '剪辑 / 声音设计',
+      img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70',
+      desc: '陈岚负责麻传媒映画的后期结构与混音，主张让环境声参与叙事。她会在初剪阶段为每段沉默单独编号，借此判断哪些停顿应当被保留，是团队里最常提出"再删一分钟"的人。'
+    }
+  };
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalContent = document.getElementById('modalContent');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(html){
+    lastFocus = document.activeElement;
+    modalContent.innerHTML = html;
+    backdrop.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.querySelectorAll('.link-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var d = memberData[btn.getAttribute('data-member')];
+      if(!d) return;
+      openModal(
+        '<div class="member-info"><img src="'+d.img+'" alt="麻传媒映画创作者'+d.name+'的头像" width="64" height="64" loading="lazy">'+
+        '<div><h3 id="modalTitle">'+d.name+'</h3><div style="color:#a45213;font-size:.86rem;font-weight:600">'+d.role+'</div></div></div>'+
+        '<p>'+d.desc+'</p>'
+      );
+    });
+  });
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+
+  /* 联系表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('contactMail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){
+      formNote.textContent = '邮箱格式看起来不太对，请再检查一下。';
+      formNote.style.color = '#ffd9b8';
+      return;
+    }
+    formNote.textContent = '已收到你的信息，我们会通过 ' + mail + ' 与你联系。';
+    formNote.style.color = '#c8f0d4';
+    showToast('提交成功，感谢你的信任');
+    form.reset();
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+            </html>
